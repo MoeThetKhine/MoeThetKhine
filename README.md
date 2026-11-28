@@ -51,17 +51,24 @@ I believe in consistent learning, hands-on development, and solving problems one
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&theme=dark&bg_color=000000&title_color=FFD700&text_color=FFFFFF&border_color=FFA500" alt="Top Languages" />
+</td>
+<td width="50%">
 <a href="https://github.com/MoeThetKhine">
-  <img src="https://streak-stats.demolab.com/?user=MoeThetKhine&theme=dark&background=000000&ring=FFA500&fire=FFA500&currStreakLabel=FFD700&sideLabels=FFFFFF&currStreakNum=FFD700&dates=AAAAAA&sideNums=FFD700" width="60%" alt="GitHub Contribution Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&theme=dark&background=000000&ring=FFA500&fire=FFA500&currStreakLabel=FFD700&sideLabels=FFFFFF&currStreakNum=FFD700&dates=AAAAAA&sideNums=FFD700" alt="GitHub Streak" />
 </a>
+</td>
+</tr>
+</table>
 
 </div>
-
----
 
 ### 📫 Connect With Me
 

@@ -1,43 +1,83 @@
 # 👋 Hi, I'm Moe Thet Khine
 
-### 💻 Aspiring Software Engineer | C# & .NET Developer
+### Aspiring Software Engineer | .NET Backend Developer
 
-I'm a **B.Sc. Cyber Security student at Lovely Professional University, India**, passionate about software engineering, backend development, and problem-solving.
+🎓 B.Sc. Cyber Security student at **Lovely Professional University, India**.
 
-I enjoy building applications, exploring software architecture, and improving my programming skills through real-world projects and algorithmic challenges.
-
-### 🛠️ Tech Stack
-
-- **Languages:** C#, Java, C, JavaScript, PHP
-- **Backend:** ASP.NET Core Web API, .NET
-- **Database:** SQL Server, MySQL
-- **ORM & Data Access:** Entity Framework Core, Dapper, ADO.NET
-- **Tools:** Git, GitHub, Postman, Visual Studio
-
-### 🎯 Currently Focused On
-
-- Data Structures & Algorithms (LeetCode)
-- Backend Development with ASP.NET Core
-- Clean Architecture & Software Design
-- Database Design and Optimization
-- Building practical projects
-
-### 🚀 Goals
-
-To become a skilled Software Engineer, build reliable and scalable software, and continuously grow through learning, collaboration, and real-world experience.
-
-### 📫 Connect With Me
-
-- **GitHub:** [MoeThetKhine](https://github.com/MoeThetKhine)
-- **LinkedIn:** [Connect with me](https://linkedin.com/in/moethetkhine/)
+I am passionate about software engineering, backend development, problem-solving, and building reliable applications. I enjoy exploring software design principles, working with databases, and continuously improving my coding skills through projects and algorithmic challenges.
 
 ---
 
-> *Learn continuously. Build consistently. Improve every day.* 🚀
-## GitHub Stats
+### 💻 Technical Skills
 
-<div style="display: flex; justify-content: center; align-items: center; max-width: 1000px; margin: 0 auto; gap: 20px;"> <a href="https://git.io/streak-stats"> <img src="https://streak-stats.demolab.com/?user=MoeThetKhine&theme=dark&background=000000&ring=FFA500&fire=FFA500&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFD700&dates=FFFFFF" alt="GitHub Streak" style="width: 42%;" /> </a> </div>
+**Languages**
+- C#, Java, C, JavaScript, PHP
 
+**Backend Development**
+- ASP.NET Core Web API
+- .NET
+- RESTful API Development
 
+**Database & Data Access**
+- SQL Server
+- MySQL
+- Entity Framework Core
+- Dapper
+- ADO.NET
 
-<!--<img src="https://github-readme-stats.vercel.app/api?username=MoeThetKhine&show_icons=true&title_color=FFD700&text_color=FFFFFF&icon_color=FFA500&bg_color=000000" style="width: 40%" alt="Moe Thet Khine's GitHub stats" /> 
+**Development Tools**
+- Git & GitHub
+- Postman
+- Visual Studio
+
+---
+
+### 🎯 Current Focus
+
+- Data Structures & Algorithms with LeetCode
+- Backend development with ASP.NET Core
+- Clean Architecture & maintainable code
+- Database design and query optimization
+- Software engineering fundamentals
+- Building practical projects
+
+---
+
+### 🚀 Career Direction
+
+My goal is to grow into a Software Engineer capable of designing, developing, and maintaining scalable, secure, and reliable software systems.
+
+I believe in consistent learning, hands-on development, and solving problems one step at a time.
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/MoeThetKhine">
+  <img src="https://streak-stats.demolab.com/?user=MoeThetKhine&theme=dark&background=000000&ring=FFA500&fire=FFA500&currStreakLabel=FFD700&sideLabels=FFFFFF&currStreakNum=FFD700&dates=AAAAAA&sideNums=FFD700" width="60%" alt="GitHub Contribution Streak" />
+</a>
+
+</div>
+
+---
+
+### 📫 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/MoeThetKhine">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/moethetkhine/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+### 💡 Learn continuously. Build consistently. Improve every day.
+
+</div>

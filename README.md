@@ -8,11 +8,6 @@ I am passionate about software engineering, backend development, problem-solving
 
 ---
 
-### 💻 Technical Skills
-
-**Languages**
-- C#, Java, C, JavaScript, PHP
-
 **Backend Development**
 - ASP.NET Core Web API
 - .NET
@@ -88,3 +83,4 @@ I believe in consistent learning, hands-on development, and solving problems one
 ### 💡 Learn continuously. Build consistently. Improve every day.
 
 </div>
+

@@ -1,12 +1,18 @@
 # 👋 Hi, I'm Moe Thet Khine
 
-### Aspiring Software Engineer | .NET Backend Developer
+<table>
+<tr>
+<td width="55%" valign="top">
+
+### 💻 About Me
+
+**Aspiring Software Engineer | .NET Backend Developer**
 
 🎓 B.Sc. Cyber Security student at **Lovely Professional University, India**.
 
 I am passionate about software engineering, backend development, problem-solving, and building reliable applications. I enjoy exploring software design principles, working with databases, and continuously improving my coding skills through projects and algorithmic challenges.
 
----
+### 🛠️ Technical Skills
 
 **Backend Development**
 - ASP.NET Core Web API
@@ -25,24 +31,33 @@ I am passionate about software engineering, backend development, problem-solving
 - Postman
 - Visual Studio
 
----
+</td>
+<td width="45%" valign="top">
 
 ### 🎯 Current Focus
 
 - Data Structures & Algorithms with LeetCode
-- Backend development with ASP.NET Core
-- Clean Architecture & maintainable code
-- Database design and query optimization
-- Software engineering fundamentals
-- Building practical projects
-
----
+- ASP.NET Core Backend Development
+- Clean Architecture & Software Design
+- Database Design & Optimization
+- Software Engineering Fundamentals
+- Building Practical Projects
 
 ### 🚀 Career Direction
 
-My goal is to grow into a Software Engineer capable of designing, developing, and maintaining scalable, secure, and reliable software systems.
+My goal is to become a Software Engineer capable of designing, developing, and maintaining **scalable, secure, and reliable software systems**.
 
 I believe in consistent learning, hands-on development, and solving problems one step at a time.
+
+### 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoeThetKhine)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/moethetkhine/)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -65,22 +80,10 @@ I believe in consistent learning, hands-on development, and solving problems one
 
 </div>
 
-### 📫 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/MoeThetKhine">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/moethetkhine/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
 ---
 
 <div align="center">
 
-### 💡 Learn continuously. Build consistently. Improve every day.
+### 💡 Learn continuously. Build consistently. Improve every day. 🚀
 
 </div>
-

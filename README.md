@@ -53,11 +53,11 @@ I believe in consistent learning, hands-on development, and solving problems one
 <table>
 <tr>
 <td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&theme=nord&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=10152C&title_color=00FFC8&text_color=FFFFFF&border_color=00D9FF&hide_border=false" alt="Bright Aurora Top Languages" />
 </td>
 <td width="50%">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&theme=nord&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=10152C&ring=00FFC8&fire=FF4FD8&currStreakLabel=00D9FF&sideLabels=A855F7&currStreakNum=B6FF00&dates=FFFFFF&sideNums=00FFC8&border=00D9FF" alt="Bright Aurora GitHub Streak" />
 </a>
 </td>
 </tr>

@@ -68,18 +68,15 @@ I believe in consistent learning, hands-on development, and solving problems one
 <table>
 <tr>
 <td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=10152C&title_color=00FFC8&text_color=FFFFFF&border_color=00D9FF&hide_border=false" alt="Bright Aurora Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0D1117&title_color=F0B90B&text_color=FFFFFF&border_color=D4AF37&hide_border=false" alt="Midnight Gold Top Languages" />
 </td>
 <td width="50%">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=10152C&ring=00FFC8&fire=FF4FD8&currStreakLabel=00D9FF&sideLabels=A855F7&currStreakNum=B6FF00&dates=FFFFFF&sideNums=00FFC8&border=00D9FF" alt="Bright Aurora GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0D1117&ring=F0B90B&fire=FF8C00&currStreakLabel=D4AF37&sideLabels=C9A227&currStreakNum=FFFFFF&dates=AAAAAA&sideNums=F0B90B&border=D4AF37" alt="Midnight Gold GitHub Streak" />
 </a>
 </td>
 </tr>
 </table>
-
-</div>
-
 ---
 
 <div align="center">

@@ -68,11 +68,11 @@ I believe in consistent learning, hands-on development, and solving problems one
 <table>
 <tr>
 <td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0D1117&title_color=F0B90B&text_color=FFFFFF&border_color=D4AF37&hide_border=false" alt="Midnight Gold Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0B1929&title_color=7DD3FC&text_color=E2E8F0&border_color=38BDF8&hide_border=false" alt="Arctic Blue Top Languages" />
 </td>
 <td width="50%">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0D1117&ring=F0B90B&fire=FF8C00&currStreakLabel=D4AF37&sideLabels=C9A227&currStreakNum=FFFFFF&dates=AAAAAA&sideNums=F0B90B&border=D4AF37" alt="Midnight Gold GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0B1929&ring=38BDF8&fire=7DD3FC&currStreakLabel=60A5FA&sideLabels=94A3B8&currStreakNum=FFFFFF&dates=CBD5E1&sideNums=7DD3FC&border=38BDF8" alt="Arctic Blue GitHub Streak" />
 </a>
 </td>
 </tr>

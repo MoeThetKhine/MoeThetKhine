@@ -68,16 +68,15 @@ I believe in consistent learning, hands-on development, and solving problems one
 <table>
 <tr>
 <td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0B1929&title_color=7DD3FC&text_color=E2E8F0&border_color=38BDF8&hide_border=false" alt="Arctic Blue Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0B1713&title_color=10B981&text_color=E5FFF3&border_color=059669&hide_border=false" alt="Emerald Forest Top Languages" />
 </td>
 <td width="50%">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0B1929&ring=38BDF8&fire=7DD3FC&currStreakLabel=60A5FA&sideLabels=94A3B8&currStreakNum=FFFFFF&dates=CBD5E1&sideNums=7DD3FC&border=38BDF8" alt="Arctic Blue GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0B1713&ring=10B981&fire=34D399&currStreakLabel=A7F3D0&sideLabels=059669&currStreakNum=FFFFFF&dates=9CA3AF&sideNums=34D399&border=059669" alt="Emerald Forest GitHub Streak" />
 </a>
 </td>
 </tr>
 </table>
----
 
 <div align="center">
 

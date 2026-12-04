@@ -49,12 +49,13 @@
 
 <table>
 <tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0D1025&title_color=C084FC&text_color=E2E8F0&border_color=8B5CF6&hide_border=false" alt="Cosmic Nebula Top Languages" />
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&theme=tokyonight" alt="Top Languages" />
 </td>
-<td width="50%">
+
+<td width="50%" align="center">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0D1025&ring=A855F7&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C084FC&currStreakNum=FFFFFF&dates=94A3B8&sideNums=22D3EE&border=8B5CF6" alt="Cosmic Nebula GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0D1025&ring=A855F7&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C084FC&currStreakNum=FFFFFF&dates=94A3B8&sideNums=22D3EE&border=8B5CF6" alt="GitHub Streak" />
 </a>
 </td>
 </tr>

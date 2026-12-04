@@ -49,19 +49,17 @@
 
 <table>
 <tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&theme=tokyonight" alt="Top Languages" />
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0B1713&title_color=10B981&text_color=E5FFF3&border_color=059669&hide_border=false" alt="Emerald Forest Top Languages" />
 </td>
-
-<td width="50%" align="center">
+<td width="50%">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0D1025&ring=A855F7&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C084FC&currStreakNum=FFFFFF&dates=94A3B8&sideNums=22D3EE&border=8B5CF6" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0B1713&ring=10B981&fire=34D399&currStreakLabel=A7F3D0&sideLabels=059669&currStreakNum=FFFFFF&dates=9CA3AF&sideNums=34D399&border=059669" alt="Emerald Forest GitHub Streak" />
 </a>
 </td>
 </tr>
 </table>
 
-</div>
 
 ## 📈 Contribution Activity
 

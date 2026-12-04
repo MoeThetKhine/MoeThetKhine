@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Moe Thet Khine 👋
+# Hi, I'm Moe Thet Khine 👩🏻‍💻
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;.NET+Backend+Developer;Cyber+Security+Student;Code.+Learn.+Innovate." />
 

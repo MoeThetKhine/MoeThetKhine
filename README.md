@@ -50,11 +50,11 @@
 <table>
 <tr>
 <td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=compact&langs_count=8&bg_color=0B1713&title_color=10B981&text_color=E5FFF3&border_color=059669&hide_border=false" alt="Emerald Forest Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MoeThetKhine&theme=monokai" alt="Top Languages" />
 </td>
 <td width="50%">
 <a href="https://github.com/MoeThetKhine">
-<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0B1713&ring=10B981&fire=34D399&currStreakLabel=A7F3D0&sideLabels=059669&currStreakNum=FFFFFF&dates=9CA3AF&sideNums=34D399&border=059669" alt="Emerald Forest GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=0D1117&ring=A855F7&fire=22D3EE&currStreakLabel=C084FC&sideLabels=A78BFA&currStreakNum=FFFFFF&dates=94A3B8&sideNums=E9D5FF&border=7C3AED" alt="GitHub Streak" />
 </a>
 </td>
 </tr>

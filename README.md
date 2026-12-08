@@ -51,9 +51,7 @@
   
 <table>
 <tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoeThetKhine&layout=donut&langs_count=10&theme=dracula&hide_border=false" alt="Top Languages" width="100%" />
-</td>
+
 <td width="50%" align="center">
 <a href="https://github.com/MoeThetKhine">
 <img src="https://streak-stats.demolab.com/?user=MoeThetKhine&background=282A36&ring=BD93F9&fire=FF79C6&currStreakLabel=BD93F9&sideLabels=FF79C6&currStreakNum=F8F8F2&dates=6272A4&sideNums=F8F8F2&border=BD93F9" alt="GitHub Streak" width="100%" />
